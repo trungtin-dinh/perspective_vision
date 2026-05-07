@@ -1,0 +1,11 @@
+streamlit>=1.27.0
+numpy
+opencv-python-headless
+Pillow
+matplotlib
+
+# Optional — enables the Learned edge detection method.
+# The model weights (~44 MB) are downloaded from PyTorch Hub on first use
+# and cached locally as a small numpy file (~25 KB) for subsequent runs.
+# torch
+# torchvision
