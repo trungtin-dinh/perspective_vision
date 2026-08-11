@@ -1,3 +1,5 @@
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/trungtin-dinh/perspective_vision)
+
 # Perspective & Geometry Vision
 
 Interactive Streamlit application for analysing perspective geometry in a single image. The app detects edges, extracts line segments, clusters dominant directions, estimates vanishing points, estimates a horizon line, and gives a geometric reading of the scene.
